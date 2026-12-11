@@ -12,3 +12,5 @@ F.A.Q:
 
 - Meu F7 não compila!
 	Vá em Tools > Build System , e verifique se a opção "Assembly ICMC" está selecionada.
+
+Para mais informações sobre o processador e sobre como rodar em Linux ou Mac acesse o github oficial do projeto: https://github.com/simoesusp/Processador-ICMC  
