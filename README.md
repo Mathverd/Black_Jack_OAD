@@ -14,3 +14,5 @@ F.A.Q:
 	Vá em Tools > Build System , e verifique se a opção "Assembly ICMC" está selecionada.
 
 Para mais informações sobre o processador e sobre como rodar em Linux ou Mac acesse o github oficial do projeto: https://github.com/simoesusp/Processador-ICMC  
+
+Link vídeo Youtube: https://www.youtube.com/watch?v=4AkAOjDOJgw
